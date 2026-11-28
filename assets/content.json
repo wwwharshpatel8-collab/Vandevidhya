@@ -1,0 +1,16 @@
+[
+  {
+    "medium": "English",
+    "std": 10,
+    "subject": "Maths",
+    "title": "Chapter 1 - Real Numbers (Sample)",
+    "url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf"
+  },
+  {
+    "medium": "Gujarati",
+    "std": 11,
+    "subject": "Accounts",
+    "title": "Sample PDF (Gujarati)",
+    "url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf"
+  }
+]
