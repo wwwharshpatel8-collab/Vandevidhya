@@ -1,0 +1,19 @@
+name: vandevidhya_app
+description: Free study app for std 6-12 with PDF solutions.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_mobile_ads: ^5.1.0
+  syncfusion_flutter_pdfviewer: ^26.2.14
+  http: ^1.2.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/content.json
